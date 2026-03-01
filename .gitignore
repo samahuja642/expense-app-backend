@@ -1,0 +1,5 @@
+node_modules/
+budget.db
+budget.db-shm
+budget.db-wal
+.env
